@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.serv.Mule.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "MuleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

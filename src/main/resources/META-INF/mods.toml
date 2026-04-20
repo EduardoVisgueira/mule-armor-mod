@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="[40,)" # Forge version for 1.18.2
+license="All Rights Reserved"
+issueTrackerURL=""
+
+[[mods]]
+modId="mulemod"
+version="1.0.0"
+displayName="Mule Armor RPG"
+displayURL=""
+logoFile="logo.png"
+credits="Created for the DawnCraft modpack"
+authors="Serv"
+description='''
+This mod enables full armor support for Mules in Minecraft 1.18.2.
+It includes the inventory slot, correct visual rendering, and defense calculation.
+Perfect for RPG modpacks like DawnCraft.
+'''
+
+# Mandatory Dependencies
+[[dependencies.mulemod]]
+modId="forge"
+mandatory=true
+versionRange="[40,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mulemod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.18.2,1.19)"
+ordering="NONE"
+side="BOTH"
+
+# IMPORTANT: Ensures Mixin works in the final mod
+[[mixins]]
+config="mule.mixins.json"

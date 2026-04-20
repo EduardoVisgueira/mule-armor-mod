@@ -1,0 +1,11 @@
+build/
+.gradle/
+run/
+out/
+.idea/
+*.iml
+*.ipr
+*.iws
+eclipse/
+*.launch
+remappedSrc/
